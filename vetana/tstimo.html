@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Testimonios | CurlBeauty</title>
+  <link rel="stylesheet" href="testimonios.css">
+</head>
+<style>*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fffaf5;
+    color:#333;
+}
+
+/* HEADER */
+
+.header{
+    height:55vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.header h1{
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.header p{
+    max-width:700px;
+    font-size:22px;
+    line-height:1.8;
+}
+
+/* TESTIMONIOS */
+
+.testimonios{
+    padding:100px 10%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap:35px;
+}
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.card h2{
+    margin-bottom:8px;
+    font-size:28px;
+}
+
+.card span{
+    color:#b08968;
+    font-size:15px;
+}
+
+.card p{
+    margin-top:20px;
+    line-height:1.9;
+    font-size:17px;
+}
+
+.stars{
+    margin-top:20px;
+    font-size:24px;
+    color:gold;
+}
+
+/* CTA */
+
+.cta{
+    background:#d4a373;
+    color:white;
+    text-align:center;
+    padding:100px 10%;
+}
+
+.cta h2{
+    font-size:50px;
+    margin-bottom:25px;
+}
+
+.cta p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+    font-size:20px;
+}
+
+.cta button{
+    margin-top:35px;
+    padding:16px 40px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#d4a373;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}</style>
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+
+    <h1>Historias Reales ✨</h1>
+
+    <p>
+      Descubre cómo BioElegance ha transformado la experiencia
+      de muchas personas con cabello crespo.
+    </p>
+
+  </header>
+
+  <!-- TESTIMONIOS -->
+
+  <section class="testimonios">
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="">
+
+      <h2>Laura Méndez</h2>
+
+      <span>Cliente desde 2025</span>
+
+      <p>
+        “Mi cabello siempre se sentía reseco después de usar
+        productos químicos. Con CurlBeauty noté una diferencia
+        increíble desde la primera semana.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="">
+
+      <h2>Camila Torres</h2>
+
+      <span>Cliente satisfecha</span>
+
+      <p>
+        “Me encanta porque mi cabello sigue viéndose natural,
+        pero ahora tiene mucho más brillo y menos frizz.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="">
+
+      <h2>Daniela Ruiz</h2>
+
+      <span>Uso frecuente</span>
+
+      <p>
+        “Probé muchos tratamientos antes y ninguno me dejó el
+        cabello tan suave sin sentirlo pesado.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="">
+
+      <h2>Sofía Herrera</h2>
+
+      <span>Cliente Premium</span>
+
+      <p>
+        “Lo mejor es que no siento el olor fuerte de otros
+        tratamientos. Se siente más natural y delicado.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/22.jpg" alt="">
+
+      <h2>Karely Ruiz</h2>
+
+      <span>Compradora frecuente</span>
+
+      <p>
+        “Ahora puedo controlar mi cabello mucho más fácil
+        sin perder mis rizos ni el movimiento natural.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+    <div class="card">
+
+      <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="">
+
+      <h2>Valentina Castro</h2>
+
+      <span>Nueva cliente</span>
+
+      <p>
+        “Definitivamente se nota que está pensado para cabello
+        crespo. Me siento mucho más segura con mi look.”
+      </p>
+
+      <div class="stars">
+        ★★★★★
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- CTA -->
+
+  <section class="cta">
+
+    <h2>
+      Tú también puedes vivir la experiencia CurlBeauty
+    </h2>
+
+    <p>
+      Únete a miles de personas que ya eligieron una alternativa
+      más natural para cuidar su cabello.
+    </p>
+
+    <button>Comprar Ahora</button>
+
+  </section>
+
+</body>
+</html>
